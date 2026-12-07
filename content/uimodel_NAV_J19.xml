@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J19" info="Bérfőzető zárjegy megrendelése" mainDocumentId="NAV_J19" major="1" minor="16" mukodesiMod="NORMAL" name="NAV_J19" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Bérfőzető zárjegy megrendelése" webName="NAV_J19" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J19" info="Bérfőzető zárjegy megrendelése" mainDocumentId="NAV_J19" major="1" minor="17" mukodesiMod="NORMAL" name="NAV_J19" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Bérfőzető zárjegy megrendelése" webName="NAV_J19" webOnell="false">
     <Form id="NAV_J19" name="NAV_J19" webDefaultLength="4" webInfo="Bérfőzető zárjegy megrendelése" webName="NAV_J19">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -5478,30 +5478,30 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>367</CalcId>
             <Msg>[Értékesíteni kívánt bérfőzött párlat és zárjegy megrendelés/Párlat és zárjegy adatai] Egy sor vagy a szöveges mező kitöltése kötelező!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
             <Msg>[Értékesíteni kívánt bérfőzött párlat és zárjegy megrendelés/Párlat és zárjegy adatai] Az értékesíteni kívánt párathoz tartozó adatokat meg kell adni!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101011</CalcId>
+            <CalcId>372</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Kötelező megadni a megrendelt zárjegyek tárolási helyét, ha az eltér a lakóhely címétől!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="error">
-            <CalcId>101012</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
@@ -5525,16 +5525,16 @@
             <Msg>Hibás dátum! (Hibakód=&lt;65/&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="error">
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100014</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
             <CalcId>100015</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100013</CalcId>
+            <CalcId>100023</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120004</SearchFieldGroupId>
